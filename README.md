@@ -3,7 +3,6 @@
 
 <br/>
 
-<img src="./assets/profile.webp" width="190" alt="Khaled Zinor - Profile Photo"/>
 
 <br/>
 
