@@ -1,6 +1,6 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=220&amp;color=0:020617,45:0F3D91,100:06B6D4&amp;text=KHALED%20ZINOR&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=AI%20%26%20DATA%20ENGINEERING%20%7C%20PYTHON%20DEVELOPER&amp;descAlignY=58&amp;descSize=16&amp;animation=fadeIn" alt="Khaled Zinor banner"/>
+
 
 <br/>
 
