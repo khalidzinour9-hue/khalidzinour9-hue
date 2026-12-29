@@ -24,7 +24,7 @@
 
 ---
 
-👨‍💻 About Me
+## 👨‍💻 About Me
 
 I'm **Khaled Zinor**, an aspiring **AI & Data Engineer** from Morocco.
 
