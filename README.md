@@ -178,7 +178,6 @@ Learning Git and GitHub through practical exercises.
 <div align="center">
 
 <a href="https://github.com/khalidzinour9-hue">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=khalidzinour9-hue&show_icons=true&hide_border=true&bg_color=020617&title_color=22D3EE&text_color=CBD5E1&icon_color=38BDF8" alt="GitHub statistics"/>
 </a>
 
 <a href="https://github.com/khalidzinour9-hue">
@@ -200,7 +199,6 @@ Learning Git and GitHub through practical exercises.
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/khalidzinour9-hue/khalidzinour9-hue/output/github-contribution-grid-snake-dark.svg"/>
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/khalidzinour9-hue/khalidzinour9-hue/output/github-contribution-grid-snake.svg"/>
-<img src="https://raw.githubusercontent.com/khalidzinour9-hue/khalidzinour9-hue/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/>
 </picture>
 
 </div>
