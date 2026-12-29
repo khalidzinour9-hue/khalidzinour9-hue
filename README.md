@@ -24,7 +24,7 @@
 
 ---
 
-## `$ whoami`
+👨‍💻 About Me
 
 I'm **Khaled Zinor**, an aspiring **AI & Data Engineer** from Morocco.
 
@@ -181,7 +181,6 @@ Learning Git and GitHub through practical exercises.
 </a>
 
 <a href="https://github.com/khalidzinour9-hue">
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khalidzinour9-hue&layout=compact&hide_border=true&bg_color=020617&title_color=22D3EE&text_color=CBD5E1" alt="Top languages"/>
 </a>
 
 <br/>
