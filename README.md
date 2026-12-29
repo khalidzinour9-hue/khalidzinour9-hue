@@ -1,5 +1,7 @@
  <div align="center">
-
+<div align="center">
+  <img src="./assets/Neon AI Python Portfolio Banner.png" width="100%" alt="AI & Data Engineering Banner"/>
+</div>
 
 <br/>
 
