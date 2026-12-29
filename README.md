@@ -1,6 +1,5 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:0F3D91,100:06B6D4&text=KHALED%20ZINOR&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=AI%20%26%20DATA%20ENGINEERING&descAlignY=58&descSize=18" width="100%" alt="Header banner"/>
 
 <br/>
 
