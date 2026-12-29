@@ -176,8 +176,6 @@ Learning Git and GitHub through practical exercises.
 <div align="center">
 
 <a href="https://github.com/khalidzinour9-hue">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=khalidzinour9-hue&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=020617&amp;title_color=22D3EE&amp;icon_color=38BDF8&amp;text_color=CBD5E1" alt="GitHub statistics"/>
-</a>
 
 <a href="https://github.com/khalidzinour9-hue">
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khalidzinour9-hue&amp;layout=compact&amp;hide_border=true&amp;bg_color=020617&amp;title_color=22D3EE&amp;text_color=CBD5E1" alt="Top languages"/>
